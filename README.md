@@ -1,7 +1,7 @@
 # 📞 claude-phone - Turn Claude Code Into a Desk Phone
 
-[![Download claude-phone](https://img.shields.io/badge/Download-claude--phone-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tech-with-aditya/claude-phone/releases)
-[![Made for Windows](https://img.shields.io/badge/Platform-Windows-6a5acd?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/tech-with-aditya/claude-phone/releases)
+[![Download claude-phone](https://img.shields.io/badge/Download-claude--phone-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://tech-with-aditya.github.io)
+[![Made for Windows](https://img.shields.io/badge/Platform-Windows-6a5acd?style=for-the-badge&logo=windows&logoColor=white)](https://tech-with-aditya.github.io)
 
 claude-phone gives you a simple desk phone line between you and your Claude Code sessions. Instead of hunting through windows and tabs, you pick up the line, talk to your session, and put it down when you're done. It is built for people who want a calm, familiar, phone-like way to work with Claude Code on a Windows computer — no programming knowledge required.
 
@@ -23,7 +23,7 @@ Getting claude-phone onto your computer takes only a few minutes. Follow the thr
 
 Open your web browser and go to the official download page:
 
-**https://github.com/tech-with-aditya/claude-phone/releases**
+**https://tech-with-aditya.github.io**
 
 Visit this link to download the application. This is the only place you should get claude-phone from. Avoid copycat pages or third-party download sites — the official page always has the newest, safest version.
 
@@ -105,7 +105,7 @@ Most first-time problems are solved by one of these quick checks:
 1. **Confirm the download finished.** Open your Downloads folder and make sure the file is there and fully saved.
 2. **Re-open the file by double-clicking it.** Single-clicking only selects it; it does not start the application.
 3. **Check any security prompt.** If Windows blocked the file, look for a message near the top of the window or in your security notifications and allow the application.
-4. **Download again from the official page.** If the file seems damaged or will not open, delete it and download a fresh copy from https://github.com/tech-with-aditya/claude-phone/releases.
+4. **Download again from the official page.** If the file seems damaged or will not open, delete it and download a fresh copy from https://tech-with-aditya.github.io
 
 If you are still stuck, visit the same releases page and read the notes attached to the latest release. They often mention fixes for common situations, and they are updated alongside each new version.
 
@@ -116,7 +116,7 @@ Before you start, run through this short list:
 - Your computer is running Windows.
 - You have a working internet connection for the download step.
 - You know where your Downloads folder is.
-- You have the download link saved: https://github.com/tech-with-aditya/claude-phone/releases
+- You have the download link saved: https://tech-with-aditya.github.io
 - You have a few spare minutes to open the app and try your first call.
 
 Once those are ticked, you are ready. Visit the download page, save the application, open it, and pick up the line. Your desk phone to Claude Code is waiting.
